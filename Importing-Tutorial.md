@@ -1,4 +1,4 @@
-NOTE: If you're getting errors with a WAV audio file, attempt to convert the WAV file to a WAV (again) using <br /> https://online-audio-converter.com/ <br />
+NOTE: If you're getting errors with a WAV audio file, attempt to convert the WAV file to a WAV (again) using https://online-audio-converter.com/ <br />
 NOTE: Make sure to get the full WAV audio file with the volume that has not been lowered. Conversion may not be accurate 
 if the audio file's volume is low <br />
 <br />
