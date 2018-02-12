@@ -1,7 +1,6 @@
-NOTE: Although the screen is resize-able, the component responsible for the text box (The component where you input the <br />
-title and artist) is not resize-able and may not work if you resize the window. <br />
-<br />
-NOTE: If you're getting errors with a WAV audio file, attempt to convert the WAV file to a WAV (again) using <br /> https://online-audio-converter.com/ 
+NOTE: If you're getting errors with a WAV audio file, attempt to convert the WAV file to a WAV (again) using <br /> https://online-audio-converter.com/ <br />
+NOTE: Make sure to get the full WAV audio file with the volume that has not been lowered. Conversion may not be accurate <br />
+if the audio file's volume is low <br />
 
 <br />
 # Steps to properly import a WAV audio file
