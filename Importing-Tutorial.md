@@ -3,7 +3,7 @@ Some errors that may occur include the sampling rate being incorrect or the expe
 NOTE: Make sure to get the full WAV audio file with the volume that has not been lowered. Conversion may not be accurate 
 if the audio file's volume is low <br />
 NOTE: DO NOT PUT SPECIAL CHARACTERS (*&...) into the text boxes! <br />
-NOTE: Do not put spaces after artist name! <br />
+NOTE: Do not put spaces after artist & title name! <br />
 
 # Steps to properly import a WAV audio file
 Step 1: Enter the title of the song you are about to import the WAV audio file of <br /> 
